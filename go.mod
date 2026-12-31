@@ -1,6 +1,6 @@
 module github.com/trickyearlobe.com/totp-cli
 
-go 1.24.1
+go 1.25.0
 
 require (
 	github.com/pquerna/otp v1.4.0
@@ -23,6 +23,6 @@ require (
 	go.uber.org/atomic v1.9.0 // indirect
 	go.uber.org/multierr v1.9.0 // indirect
 	golang.org/x/sys v0.29.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
